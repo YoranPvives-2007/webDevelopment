@@ -1,0 +1,116 @@
+body {
+font: 1.2em Verdana, Helvetica, Arial, sans-serif;
+width: 95%;
+margin: 0 auto;
+color: #444444;
+background-color: white;
+}
+
+#wrapper {
+width: 100%;
+}
+
+header {
+text-align: center;
+margin-bottom: 40px;
+}
+
+#imgHeader {
+width: 500px;
+}
+
+#content {
+width: 70%;
+float: left;
+}
+
+#content p {
+line-height: 1.2;
+}
+
+#elixirs {
+width: 30%;
+float: right;
+
+padding: 10px;
+
+text-align: center;
+
+border: 1px solid #007e7e;
+
+background-image: url("../images/cocktail.gif");
+background-repeat: repeat-x;
+background-position: top center;
+
+box-sizing: border-box;
+
+font-size: 80%;
+}
+
+#elixirs h1 {
+color: black;
+font-size: 1.4em;
+}
+
+#elixirs h2 {
+color: crimson;
+font-size: 1.2em;
+}
+
+#elixirs a:hover {
+background-color: brown;
+color: white;
+}
+
+h1 {
+color: #007e7e;
+font-size: 150%;
+}
+
+h2 {
+color: #007e7e;
+font-size: 130%;
+}
+
+#guarantee {
+margin: 30px;
+padding: 20px 20px 20px 87px;
+
+background-color: #a7cece;
+background-image: url("../images/background.gif");
+background-repeat: no-repeat;
+background-position: top left;
+
+color: #444444;
+
+border: 2px dotted white;
+
+font-style: italic;
+}
+
+.cd {
+font-style: italic;
+}
+
+.artist {
+font-weight: bold;
+}
+
+a {
+color: inherit;
+}
+
+a:hover {
+color: #007e7e;
+}
+
+footer {
+clear: both;
+
+text-align: center;
+
+font-size: 50%;
+
+margin-top: 20px;
+padding-top: 20px;
+}
