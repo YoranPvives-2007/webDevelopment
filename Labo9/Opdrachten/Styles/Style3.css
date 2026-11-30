@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 95%;
+    margin: 0 auto;
+}
+
+.site-header {
+    height: 200px;
+    background-image: url("../Images/bgsky3.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: darkblue;
+    position: relative;
+}
+
+.site-header h1 {
+    font-size: 300%;
+    font-style: italic;
+    font-weight: bold;
+    margin: 0;
+    padding-top: 20px;
+}
+
+.site-header h2 {
+    font-size: 240%;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.site-header img {
+    position: absolute;
+    right: 250px;
+    bottom: 60px;
+    z-index: 10;
+}
+
+.news-section {
+    width: 25%;
+    background-color: #dddddd;
+    border: 1px solid #999999;
+    float: right;
+    box-sizing: border-box;
+}
+
+.news-section h3 {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    font-size: 120%;
+    margin: 0;
+    padding: 5px;
+}
+
+.news-section p {
+    color: #666666;
+    font-size: 90%;
+    padding: 0 10px;
+}
+
+main {
+    width: calc(75% - 10px);
+    margin-right: 10px;
+    float: left;
+}
+
+.introduction {
+    background-color: white;
+    color: black;
+    text-align: justify;
+    padding: 20px 30px 20px 20px;
+}
+
+.introduction strong,
+.introduction span {
+    color: blue;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.logo-section {
+    float: left;
+    margin: 20px;
+}
+
+.logo-section img {
+    display: block;
+}
+
+.gallery {
+    background-color: #999999;
+    padding: 20px;
+    margin-right: 0;
+}
+
+.gallery-item {
+    display: inline-block;
+    margin: 0 20px 20px 0;
+}
+
+.gallery-item img {
+    width: 180px;
+    height: 180px;
+    padding: 10px;
+    background-color: white;
+    border: 1px dotted white;
+    box-sizing: border-box;
+    display: block;
+}
+
+.bottom-section {
+    clear: both;
+    background-color: #666666;
+    color: white;
+    line-height: 2em;
+    display: flex;
+    padding-left: 120px;
+}
+
+.bottom-section nav {
+    margin-right: 100px;
+}
+
+.bottom-section a {
+    color: white;
+    text-decoration: none;
+}
+
+.bottom-section a:hover {
+    color: red;
+}
+
+.site-footer {
+    text-align: center;
+    background-color: white;
+    color: black;
+    padding: 10px;
+}
