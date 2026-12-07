@@ -1,0 +1,10 @@
+.row > div {
+    border: 1px solid black;
+    min-height: 100px;
+    text-align: center;
+    padding: 20px;
+}
+
+article {
+    padding: 20px;
+}
